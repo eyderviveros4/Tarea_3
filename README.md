@@ -2,7 +2,7 @@
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](PEGAR_AQUI_URL_DE_STREAMLIT)
 
-**Dashboard publicado:** PEGAR_AQUI_URL_DE_STREAMLIT
+**Dashboard publicado:** https://sismos-eyder.streamlit.app/
 
 ## Descripción del proyecto
 
@@ -14,7 +14,7 @@ Elegí este dataset porque Colombia está en el borde noroccidental de Sudaméri
 
 ## Captura del dashboard
 
-![Dashboard funcionando](captura_dashboard.png)
+<img width="916" height="477" alt="image" src="https://github.com/user-attachments/assets/fd0fe6c8-f172-4b3c-8640-db6da50d129f" />
 
 ## Hallazgos principales
 
